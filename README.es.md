@@ -4,6 +4,8 @@
 
 ![SottotitoliLive: Habla, lee grandes líneas, exporta](docs/screenshot-sottotitolilive-es.png)
 
+![Demo SottotitoliLive: inicia, directo, estilos, guardado — paso a paso](docs/demo-sottotitolilive-es.gif)
+
 Web app para **subtítulos en tiempo real**: habla y lee grandes líneas en vivo, sesiones guardadas en automático, exporta SRT/VTT/TXT. El reconocimiento usa la voz integrada del navegador; todo queda en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
