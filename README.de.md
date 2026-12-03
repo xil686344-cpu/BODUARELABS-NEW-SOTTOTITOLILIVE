@@ -4,6 +4,8 @@
 
 ![SottotitoliLive: Sprich, lies große Zeilen, exportiere](docs/screenshot-sottotitolilive-de.png)
 
+![SottotitoliLive-Demo: starten, live, Stile, speichern — Schritt für Schritt](docs/demo-sottotitolilive-de.gif)
+
 Web-App für **Echtzeit-Untertitel**: sprich und lies große Live-Zeilen, Sitzungen auto-gespeichert, SRT/VTT/TXT-Export. Erkennung nutzt die Browser-Stimme; alles bleibt auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
