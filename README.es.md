@@ -1,0 +1,44 @@
+[🇬🇧 English](README.md) | [🇮🇹 Italiano](README.it.md) | **🇪🇸 Español** | [🇫🇷 Français](README.fr.md) | [🇩🇪 Deutsch](README.de.md)
+
+# ★ SottotitoliLive
+
+![SottotitoliLive: Habla, lee grandes líneas, exporta](docs/screenshot-sottotitolilive-es.png)
+
+Web app para **subtítulos en tiempo real**: habla y lee grandes líneas en vivo, sesiones guardadas en automático, exporta SRT/VTT/TXT. El reconocimiento usa la voz integrada del navegador; todo queda en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
+
+## Funciones
+
+- 🎙 En vivo: grandes líneas en tiempo real mientras hablas, multi-idioma
+- 💾 Sesiones guardadas en automático al detener, con texto completo
+- 📄 Exporta en un clic: SRT, VTT, TXT
+- 🎨 Estilos: tamaño de texto, líneas visibles
+- 🌐 5 idiomas UI, cero dependencias, instalable, offline-first
+
+## Inicio rápido
+
+```bash
+git clone https://github.com/xil686344-cpu/BoduareLabs-NEW-SottotitoliLive.git
+cd BoduareLabs-NEW-SottotitoliLive
+```
+
+1. Abre `index.html` (o `python3 server.py`), permite el micrófono.
+2. En vivo: elige el idioma, pulsa Iniciar, habla.
+3. Detén: la sesión se guarda sola; reábrela desde Sesiones para exportar.
+
+## Privacidad
+
+Todo queda en tu dispositivo (localStorage). El reconocimiento usa la voz integrada del navegador. La documentación interna está en italiano.
+
+## Licencia
+
+**MIT © 2026 BoduareLabs** — texto completo en [`LICENSE`](LICENSE).
+
+
+
+
+
+
+
+
+
+<p align="center">BoduareLabs ©</p>
