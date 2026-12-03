@@ -4,6 +4,8 @@
 
 ![SottotitoliLive: Speak, read big live lines, export](docs/screenshot-sottotitolilive-en.png)
 
+![SottotitoliLive demo: go live, real-time, styles, auto-save — step by step](docs/demo-sottotitolilive-en.gif)
+
 Web app for **real-time subtitles**: speak and read big live lines, auto-saved sessions, SRT/VTT/TXT export. Recognition uses your browser built-in voice; everything stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
