@@ -1,0 +1,15 @@
+{
+ "name": "★ SottotitoliLive",
+ "short_name": "SottotitoliLive",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#C1121F",
+ "theme_color": "#C1121F",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
